@@ -2,8 +2,8 @@
 # Do NOT edit it during Part 1 or Part 2.
 
 WELCOME_MESSAGE = "Hello from my laptop!"
+WELCOME_MESSAGE = "Hello from GitHub and my laptop!"
 COURSE_LEVEL = "Beginner"
-
 
 def show_message():
     print(WELCOME_MESSAGE)
